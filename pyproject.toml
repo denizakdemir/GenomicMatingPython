@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genomic-mating"
+version = "0.0.1"
+authors = [
+  { name="Cline", email="cline@example.com" },
+]
+description = "A platform for genomic mating designs in plant breeding."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License", # Choose appropriate license
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pandas>=1.0",
+    "numpy>=1.18",
+    "scipy>=1.5",
+    "cyvcf2>=0.30", # Added for VCF reading
+    "pandas-plink>=2.0", # Added for PLINK reading
+    "matplotlib>=3.0", # Added for plotting
+    "seaborn>=0.11", # Added for enhanced plotting
+    "networkx>=2.5", # Added for network plots
+    "pymoo>=0.6", # Added for multi-objective optimization
+    # Add other core dependencies as needed
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=6.0",
+]
+dev = [
+    "genomic-mating[test]",
+    # Add linters, formatters etc. here
+    "ruff",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/user/GenomicMatingPython" # Replace with actual URL
+"Bug Tracker" = "https://github.com/user/GenomicMatingPython/issues" # Replace
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+# Add ruff configuration if desired
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"] # Enable basic flake8 rules + isort

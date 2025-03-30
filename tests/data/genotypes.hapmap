@@ -1,0 +1,5 @@
+rs# alleles chrom pos strand assembly# center protLSID assayLSID panelLSID QCcode Ind1 Ind2 Ind3
+rs1 G/A 1 1000 + NA NA NA NA NA + A A G G A G
+rs2 T/C 1 2000 + NA NA NA NA NA + T C C C T T
+rs3 A/G 1 3000 + NA NA NA NA NA + G G A A A G
+rs4 C/T 2 1500 + NA NA NA NA NA + C C C C C T
